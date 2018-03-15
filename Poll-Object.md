@@ -1,19 +1,25 @@
-# Polls package for Laravel
+# Poll object
 
-Package  to create different type of polls on your site.
+Fields:
 
-Package has routes for create your polls and options, you can add middlware for set access and prefix to manage url 
+    'title'     : string
 
-Package has route for voting, but use only authorized user.
+    'active'    : tinyint
 
-## Install 
+    'anonymous' : tinyint
 
-```composer require orangeshadow/polls```
+    'position'  : integer
 
-then copy config, migration and lang
- 
-```php artisan vendor:publish OrangeShadow\\Polls\\SeriviceProvider``` 
+    'type'      : string    - *Type of Poll
 
-run migration
+    'closed_at' : datetime 
 
-```php artisan migrate```
+Available types of Poll:
+
+1. User can get only one Vote (like radio): `\\OrangeShadow\\Polls\\Types\\SingleVote`
+
+2. User can check some option (like checkbox) `\\OrangeShadow\\Polls\\Types\\MultiVote`
+
+3. User must specified order by priority `\\OrangeShadow\\Polls\\Types\\VariableVote`
+
+You can write your poll type extends from PollTypeAbstract 
