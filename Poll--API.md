@@ -1,4 +1,4 @@
-## METHOD: GET
+## METHOD GET: /poll
 
 Get List of polls
 
@@ -13,7 +13,7 @@ Query params for list filtering:
     closed_at_from:date
     closed_at_to: date
 
-### RETURN
+### RETURN JSON
 ```
 {
   "current_page":1,
@@ -43,7 +43,7 @@ Query params for list filtering:
 }
 ```
 
-## METHOD: POST
+## METHOD POST: /poll 
 
 Make a poll
 
@@ -57,9 +57,59 @@ Make a poll
     closed_at_from:date
     closed_at_to: date
 
-* - required field
+field with * are required
 
-### RETURN
+### RETURN JSON
+```
+{
+   "id":1,
+   "title":"Who is the best football player in the world?",
+   "type":"OrangeShadow\\Polls\\Types\\SingleVote",
+   "active":1,
+   "anonymous":0,
+   "position":1,
+   "closed_at":null,
+   "created_at":"2018-03-15 21:48:25",
+   "updated_at":"2018-03-15 21:48:25"
+}
+```
+
+## METHOD GET: /poll/{id} 
+
+Get a poll json
+
+### RETURN JSON
+```
+{
+   "id":1,
+   "title":"Who is the best football player in the world?",
+   "type":"OrangeShadow\\Polls\\Types\\SingleVote",
+   "active":1,
+   "anonymous":0,
+   "position":1,
+   "closed_at":null,
+   "created_at":"2018-03-15 21:48:25",
+   "updated_at":"2018-03-15 21:48:25"
+}
+```
+
+## METHOD PUT: /poll/{id} 
+
+Update a poll
+
+### FORM-DATA PARAMS   
+    active    : tinyint
+    anonymous : tinyint
+    position  : integer
+    title*    : string
+    type*     : string
+    closed_at : date
+    closed_at_from:date
+    closed_at_to: date
+
+field with * are required
+
+### RETURN JSON
 ```
 {
    "id":1,
