@@ -14,15 +14,15 @@
 
     'closed_at' : datetime 
 
-    Available types of Poll:
+Available types of Poll:
 
-    1. User can get only one Vote (like radio): `\\OrangeShadow\\Polls\\Types\\SingleVote`
+1. User can get only one Vote (like radio): `\\OrangeShadow\\Polls\\Types\\SingleVote`
 
-    2. User can check some option (like checkbox) `\\OrangeShadow\\Polls\\Types\\MultiVote`
+2. User can check some option (like checkbox) `\\OrangeShadow\\Polls\\Types\\MultiVote`
 
-    3. User must specified order by priority `\\OrangeShadow\\Polls\\Types\\VariableVote`
+3. User must specified order by priority `\\OrangeShadow\\Polls\\Types\\VariableVote`
 
-    You can write your poll type extends from PollTypeAbstract 
+You can write your poll type extends from PollTypeAbstract 
 
 ## Methods:
 
