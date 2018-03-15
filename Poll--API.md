@@ -51,8 +51,8 @@ Make a poll
     active    : tinyint
     anonymous : tinyint
     position  : integer
-  * title     : string
-  * type      : string
+    title*    : string
+    type*     : string
     closed_at : date
     closed_at_from:date
     closed_at_to: date
