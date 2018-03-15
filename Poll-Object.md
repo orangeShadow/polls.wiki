@@ -36,4 +36,4 @@
 `getOptionsCount()`: _integer_
 
     Get number of user who vote of poll
-'getVoterCount()`: _integer_
+`getVoterCount()`: _integer_
