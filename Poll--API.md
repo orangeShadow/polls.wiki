@@ -123,3 +123,12 @@ field with * are required
    "updated_at":"2018-03-15 21:48:25"
 }
 ```
+
+## METHOD DELETE: /poll/{id} 
+
+Delete a poll
+
+### RETURN JSON
+```
+{"success":true}
+```
