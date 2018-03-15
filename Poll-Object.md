@@ -25,7 +25,7 @@ You can write your poll type extends from PollTypeAbstract
 ## Methods:
 
     Get list of option
-`options()` : _Illuminate\Database\Eloquent\Collection of  OrangeShadow\\Polls\\Option_
+`options()` : _Illuminate\Database\Eloquent\Relations\HasMany_
 
     Check is poll closed or not active
 `isClosed()` : _boolean_
