@@ -1,5 +1,3 @@
-# Poll object
-
 ## Fields:
 
     'title'     : string
