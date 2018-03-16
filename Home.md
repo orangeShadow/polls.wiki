@@ -8,7 +8,7 @@ Package has route for voting, but use only authorized user.
 
 ## Install 
 
-```composer require orangeshadow/polls```
+```composer require orangeshadow/polls:dev-master```
 
 then copy config, migration and lang
  
