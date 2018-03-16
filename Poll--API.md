@@ -132,3 +132,55 @@ Delete a poll
 ```
 {"success":true}
 ```
+
+## METHOD POST: poll/{id}/vote
+
+Make a vote
+
+### FORM-DATA PARAMS   
+    options*: array
+
+field with * are required
+
+### RETURN JSON
+```
+{
+  "success":true,
+  "results": {
+    "10": {
+      "title":"Opportunities for professional development",
+      "voter_count":1,
+      "total_weight":6,
+      "percent":100
+    },
+    "8": {
+      "title":"The compensation and benefits offered",
+      "voter_count":1,
+      "total_weight":5,
+      "percent":83.33
+    },
+    "9": {
+      "title":"The languages, frameworks, and other technologies I'd be working with",
+      "voter_count":1,
+      "total_weight":4,
+      "percent":66.67
+    },
+    "11": {
+      "title":"The office environment or company culture",
+      "voter_count":1,
+      "total_weight":3,
+      "percent":50
+    },
+    "13": {
+      "title":"The industry that I'd be working in",
+      "voter_count":1,"total_weight":2,"percent":33.33
+    },
+    "12": {
+      "title":"The opportunity to work from home\/remotely",
+      "voter_count":1,
+      "total_weight":1,
+      "percent":16.67
+    }
+  }
+}
+```
