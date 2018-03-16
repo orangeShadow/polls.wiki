@@ -69,9 +69,9 @@ Get option
 }
 ```
 
-## METHOD PUT: /poll/{id} 
+## METHOD PUT: /option/{id} 
 
-Update a poll
+Update a option
 
 ### FORM-DATA PARAMS   
     poll_id:  integer
