@@ -144,6 +144,7 @@ field with * are required
 
 ### RETURN JSON
 ```
+example response from  variable poll
 {
   "success":true,
   "results": {
