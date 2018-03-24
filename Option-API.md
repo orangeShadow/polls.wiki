@@ -18,7 +18,9 @@ Query params for list filtering:
        "id":1,
        "poll_id":1,
        "title": "Messi",
-       "position": 1
+       "position": 1,
+       "votesCount":0,
+       "totalWeight":0
      },...
   ],
   "first_page_url":"http:\/\/localhost\/option?page=1",
@@ -62,10 +64,12 @@ Get option
 ### RETURN JSON
 ```
 {
-   id:1,
-   poll_id: 1
-   title:"Messi",
-   position:1
+   "id":1,
+   "poll_id": 1
+   "title": "Messi",
+   "position":1,
+   "votesCount":0,
+   "totalWeight":0
 }
 ```
 
