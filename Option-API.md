@@ -1,4 +1,4 @@
-## METHOD GET: /option
+## METHOD GET: /{admin_route_prefix}/option
 
 Get List of opiton
 
@@ -36,7 +36,7 @@ Query params for list filtering:
 }
 ```
 
-## METHOD POST: /option 
+## METHOD POST: /{admin_route_prefix}/option 
 
 Make a option
 
@@ -57,7 +57,7 @@ field with * are required
 }
 ```
 
-## METHOD GET: /option/{id} 
+## METHOD GET: /{admin_route_prefix}/option/{id} 
 
 Get option
 
@@ -73,7 +73,7 @@ Get option
 }
 ```
 
-## METHOD PUT: /option/{id} 
+## METHOD PUT: /{admin_route_prefix}/option/{id} 
 
 Update a option
 
@@ -94,7 +94,7 @@ field with * are required
 }
 ```
 
-## METHOD DELETE: /option/{id} 
+## METHOD DELETE: /{admin_route_prefix}/option/{id} 
 
 Delete a option
 
