@@ -76,7 +76,7 @@ field with * are required
 
 ## METHOD GET: /{admin_route_prefix}/poll/{id} 
 
-Get a poll json
+Get a poll json for admin
 
 ### RETURN JSON
 ```
@@ -90,6 +90,42 @@ Get a poll json
    "closed_at":null,
    "created_at":"2018-03-15 21:48:25",
    "updated_at":"2018-03-15 21:48:25"
+}
+```
+
+## METHOD GET: /{public_route_prefix}/poll/{id} 
+
+Get a poll json for users
+
+### RETURN JSON
+```
+{
+  poll: {
+          "id":1,
+          "title":"Who is the best football player in the world?",
+          "type":"OrangeShadow\\Polls\\Types\\SingleVote",
+          "active":1,
+          "anonymous":0,
+          "position":1,
+          "closed_at":null,
+          "created_at":"2018-03-15 21:48:25",
+          "updated_at":"2018-03-15 21:48:25"
+  },
+  options:[
+    {
+      id: number,
+      title: string
+    }, ...
+  ],
+  results:{ 
+    "option_id": {
+      "title": string
+      "voter_count": numeric,
+      "total_weight":numeric,
+      "percent":numeric
+    },...
+  }
+  
 }
 ```
 
