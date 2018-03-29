@@ -1,4 +1,4 @@
-## METHOD GET: /poll
+## METHOD GET: /{admin_route_prefix}/poll
 
 Get List of polls
 
@@ -43,7 +43,7 @@ Query params for list filtering:
 }
 ```
 
-## METHOD POST: /poll 
+## METHOD POST: /{admin_route_prefix}/poll 
 
 Make a poll
 
@@ -74,7 +74,7 @@ field with * are required
 }
 ```
 
-## METHOD GET: /poll/{id} 
+## METHOD GET: /{admin_route_prefix}/poll/{id} 
 
 Get a poll json
 
@@ -93,7 +93,7 @@ Get a poll json
 }
 ```
 
-## METHOD PUT: /poll/{id} 
+## METHOD PUT: /{admin_route_prefix}/poll/{id} 
 
 Update a poll
 
@@ -124,7 +124,7 @@ field with * are required
 }
 ```
 
-## METHOD DELETE: /poll/{id} 
+## METHOD DELETE: /{admin_route_prefix}/poll/{id} 
 
 Delete a poll
 
@@ -133,7 +133,7 @@ Delete a poll
 {"success":true}
 ```
 
-## METHOD POST: poll/{id}/vote
+## METHOD POST: /{admin_route_prefix}poll/{id}/vote
 
 Make a vote
 
