@@ -169,7 +169,7 @@ Delete a poll
 {"success":true}
 ```
 
-## METHOD POST: /{public_route_prefix}poll/{id}/vote
+## METHOD POST: /{public_route_prefix}/poll/{id}/vote
 
 Make a vote
 
